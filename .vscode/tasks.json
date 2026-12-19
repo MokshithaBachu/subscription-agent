@@ -1,0 +1,55 @@
+{
+	"version": "2.0.0",
+	"tasks": [
+		{
+			"label": "Run subscription agent",
+			"type": "shell",
+			"command": "uv",
+			"args": [
+				"run",
+				"--with-requirements",
+				"backend\\requirements.txt",
+				"--",
+				"python",
+				"-m",
+				"uvicorn",
+				"app.main:app",
+				"--reload",
+				"--app-dir",
+				"backend",
+				"--host",
+				"127.0.0.1",
+				"--port",
+				"8000"
+			],
+			"isBackground": true,
+			"problemMatcher": [],
+			"group": "build"
+		},
+		{
+			"label": "Run subscription agent on 8080",
+			"type": "shell",
+			"command": "uv",
+			"args": [
+				"run",
+				"--with-requirements",
+				"backend\\requirements.txt",
+				"--",
+				"python",
+				"-m",
+				"uvicorn",
+				"app.main:app",
+				"--reload",
+				"--app-dir",
+				"backend",
+				"--host",
+				"127.0.0.1",
+				"--port",
+				"8080"
+			],
+			"isBackground": true,
+			"problemMatcher": [],
+			"group": "build"
+		}
+	]
+}
