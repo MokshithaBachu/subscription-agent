@@ -1,0 +1,11 @@
+service_name,category,plan_name,amount,currency,billing_cycle,next_renewal_date,start_date,usage_frequency,usage_units,usage_period,purpose,notes
+StreamPlus,Streaming,Premium,499,INR,monthly,2027-01-05,2025-03-01,3,days,30 days,Movies and series,
+ShowTime Yearly,Streaming,Annual,2400,INR,yearly,2026-12-24,2025-12-24,1,days,60 days,Movies and series,Renews very soon
+CloudBox,Cloud Storage,100 GB,1299,INR,yearly,2027-02-12,2024-02-12,12,GB used,30 days,File backup,
+DriveMore,Cloud Storage,200 GB,219,INR,monthly,2027-01-10,2025-06-10,,,,File backup,No usage data supplied
+TuneBox,Music,Individual,119,INR,monthly,2027-01-02,2024-08-02,0,hours,30 days,Listening while commuting,
+NotePro,Productivity,Pro,8,USD,monthly,2027-01-20,2025-01-20,20,sessions,30 days,Study notes,Billed in USD
+LearnHub,Learning,Plus,1500,INR,quarterly,2027-03-01,2025-09-01,4,hours,90 days,Online courses,
+FitPass,,Gym,350,INR,weekly,2027-01-03,2025-11-01,2,sessions,30 days,Workouts,Weekly billing is an estimate
+GameVault,Gaming,Ultimate,549,INR,monthly,,2025-05-01,,,,Weekend gaming,Renewal date missing
+MysteryApp,Productivity,Basic,99,,monthly,05/06/2027,2025-02-01,1,days,30 days,Unknown,Missing currency and ambiguous date
