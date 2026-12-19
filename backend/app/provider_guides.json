@@ -1,0 +1,13 @@
+{
+  "_help": "Add provider-specific guidance here. A provider's URL and steps are shown ONLY when \"verified\" is true and official_url is set. Verify the URL against the provider's own site and record the date in verified_on.",
+  "_example_entry": {
+    "match": ["examplestream"],
+    "name": "ExampleStream",
+    "official_url": "https://example.com/account",
+    "verified": false,
+    "verified_on": null,
+    "steps": ["Open Account > Membership.", "Choose Cancel membership."],
+    "consequences": ["Access continues until the end of the billing period."]
+  },
+  "providers": []
+}
