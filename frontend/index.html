@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Subscription Review Agent</title>
+<link rel="stylesheet" href="style.css">
+<script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top">
+  <h1>Subscription Review Agent</h1>
+  <nav id="nav" aria-label="Main" hidden>
+    <button data-view="upload">Upload</button>
+    <button data-view="subs">Subscriptions</button>
+    <button data-view="dash">Dashboard</button>
+    <button data-view="recs">Recommendations</button>
+    <button data-view="history">History</button>
+    <button data-view="settings">Settings</button>
+    <button id="logout" class="ghost">Sign out</button>
+  </nav>
+</header>
+<main id="main" tabindex="-1"></main>
+<div id="toast" role="status" aria-live="polite"></div>
+<dialog id="dlg"><form method="dialog" id="dlgform"></form></dialog>
+<script src="app.js"></script>
+</body>
+</html>
